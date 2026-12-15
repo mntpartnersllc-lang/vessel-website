@@ -541,13 +541,24 @@ dl.meta dd{margin:0;}
 .cost i{grid-column:1/-1;display:block;height:8px;border-radius:4px;background:var(--accent);}
 .cost-total{margin-top:18px;font-size:17px;}
 </style>
+<style id="hot">
+.btn.btn-hot{position:relative;background:#FFB020!important;color:#122039!important;font-size:19px;font-weight:800;padding:18px 34px;border-radius:11px;}
+.btn.btn-hot::after{content:"";position:absolute;inset:-3px;border-radius:13px;border:3px solid #FFB020;pointer-events:none;animation:hotring 1.8s ease-out infinite;}
+.btn.btn-hot:hover{background:#FFC24D!important;}
+.btn-hot .arr{display:inline-block;margin-left:6px;animation:hotarr 1.2s ease-in-out infinite;}
+.navbook.navhot{background:#FFB020;color:#122039;border-color:#FFB020;}
+.navbook.navhot:hover{background:#FFC24D;color:#122039;border-color:#FFC24D;}
+@keyframes hotring{0%{transform:scale(1);opacity:.9}100%{transform:scale(1.18,1.45);opacity:0}}
+@keyframes hotarr{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+@media(prefers-reduced-motion:reduce){.btn.btn-hot::after,.btn-hot .arr{animation:none;}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="wrap nav">
     <a class="logo" href="index.html"><img src="img/logo-navy.png" alt="Vessel Filtration Systems logo"><b>Vessel Filtration</b></a>
-    <div class="navacts"><a class="navbook" href="contact.html#book">Schedule</a><a class="navcall" href="tel:+16824295157"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2z" fill="currentColor"/></svg><span class="nc-num">(682) 429-5157</span><span class="nc-word">Call</span></a></div>
+    <div class="navacts"><a class="navbook navhot" href="quote.html">Free quote</a><a class="navcall" href="tel:+16824295157"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2z" fill="currentColor"/></svg><span class="nc-num">(682) 429-5157</span><span class="nc-word">Call</span></a></div>
   </div>
 </header>
 <div class="tabs"><div class="wrap tabrow"><a class="tab" href="index.html">Home</a><a class="tab" href="water.html">Your Water</a><a class="tab" href="systems.html">Systems</a><a class="tab" href="test.html">Free Test</a><a class="tab on" href="service-areas.html">Service Areas</a><a class="tab" href="contact.html">Contact</a></div></div>
@@ -582,7 +593,7 @@ dl.meta dd{margin:0;}
       </div>
       <div class="gauge"><div class="g-h"><b>PFOA</b><span>Measured <b style="color:#C2452F">8.3 ppt</b> against a limit of 4.0</span></div><div class="g-bar"><div class="g-safe" style="width:55%"></div><div class="g-fill" style="width:100.0%"><span class="g-val">8.3 ppt</span></div><div class="g-limit" style="left:55%"></div></div><div class="g-foot">That sample came in <b>108% over</b> the federal limit.</div></div><div class="hscale"><div class="hs-h">Water hardness in Kennedale: about 8 grains per gallon</div><div class="hs-bar"><div class="hs-pin" style="left:40.0%" data-l="8 gr"></div></div><div class="hs-lbl"><span>0 &mdash; Soft</span><span>7 &mdash; Hard</span><span>10+ &mdash; Very hard</span><span>20</span></div></div>
       <div class="rsrc">Source: City of Fort Worth 2023 Water Quality Report; EPA UCMR5</div>
-      <div class="bigcta"><a class="btn" href="contact.html#book">Book my free Kennedale water test</a><div class="cta-alt">Prefer to call? <a href="tel:+16824295157"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width:15px;height:15px;vertical-align:-2px;"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2z" fill="currentColor"/></svg> (682) 429-5157</a></div><div class="sub">About 30 minutes at your kitchen sink. The numbers are yours to keep.</div></div>
+      <div class="bigcta"><a class="btn btn-hot" href="quote.html">Get my free quote <span class="arr" aria-hidden="true">&rarr;</span></a><div class="cta-alt">Prefer to call? <a href="tel:+16824295157"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true" style="width:15px;height:15px;vertical-align:-2px;"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2z" fill="currentColor"/></svg> (682) 429-5157</a></div><div class="sub">Send 3 photos online or have us test at your sink. Your pick.</div></div>
     </div>
   </div>
 </section>
@@ -625,7 +636,7 @@ dl.meta dd{margin:0;}
 <div class="cta-strip">
   <div class="wrap cs">
     <div><b>Want to know what&rsquo;s in your water?</b><span>We&rsquo;ll test it at your kitchen sink for free. No pressure to buy that day.</span></div>
-    <a class="btn" href="contact.html#book">Book the free test</a>
+    <a class="btn btn-hot" href="quote.html">Get a free quote <span class="arr" aria-hidden="true">&rarr;</span></a>
   </div>
 </div>
 <footer>
@@ -646,7 +657,7 @@ for(var j=0;j<els.length;j++)ob.observe(els[j]);})();
 </script>
 <div class="actionbar" id="actionbar">
   <a class="ab-call" href="tel:+16824295157"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.24 11.4 11.4 0 0 0 3.6.58 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.46.58 3.6a1 1 0 0 1-.25 1l-2.23 2.2z" fill="currentColor"/></svg><span class="ab-word">Call now</span><span class="ab-num">Call (682) 429-5157</span></a>
-  <a class="ab-book" href="contact.html#book">Schedule now</a>
+  <a class="ab-book" href="quote.html">Free quote</a>
 </div>
 <script>
 (function(){
